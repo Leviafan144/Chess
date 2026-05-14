@@ -1,0 +1,286 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\chess_cursovaya\\chessmate_cursovaya\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:chessmate_cursovaya\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Chess_cursovaya||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\ChessBoard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\ChessBoard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Restart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\Restart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\chessmate_cursovaya\\start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:chessmate_cursovaya\\start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\Start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Pawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\Pawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Figure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\Figure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Knight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\Knight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\King.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\King.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\chessmate_cursovaya\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:chessmate_cursovaya\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\chessmate_cursovaya\\restart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:chessmate_cursovaya\\restart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Rook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\Rook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Queen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\Queen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Bishop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A30ED-C2E7-4EC8-A966-D7B4C43FA9F9}|Chessmate_cursovaya\\Chess_cursovaya.csproj|solutionrelative:Chessmate_cursovaya\\Bishop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChessBoard.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\ChessBoard.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\ChessBoard.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\ChessBoard.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\ChessBoard.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAhwK4AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T20:03:01.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Form1.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Form1.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T19:47:50.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Program.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Program.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T19:47:37.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Restart.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Restart.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Restart.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Restart.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\Restart.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T08:25:53.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Start.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Start.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Start.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Start.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Chessmate_cursovaya\\Start.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:55:47.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Start.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Start.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Start.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Start.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\Start.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADgvxQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:56:36.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pawn.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Pawn.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Pawn.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Pawn.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\Pawn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T15:39:47.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Figure.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Figure.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Figure.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Figure.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\Figure.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwE8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T20:02:57.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Knight.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Knight.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Knight.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Knight.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\Knight.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T21:34:03.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "King.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\King.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\King.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\King.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\King.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T19:47:27.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Form1.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Chessmate_cursovaya\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:53:35.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Restart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Restart.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Restart.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Restart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Chessmate_cursovaya\\Restart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T08:23:43.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Rook.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Rook.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Rook.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Rook.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\Rook.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T19:47:44.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Form1.Designer.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\Form1.Designer.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAYwGQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T19:48:00.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Queen.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Queen.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Queen.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Queen.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\Queen.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAADwvzsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T19:47:41.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Bishop.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Bishop.cs",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Bishop.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Bishop.cs",
+              "RelativeToolTip": "Chessmate_cursovaya\\Bishop.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T14:41:43.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Chess_cursovaya",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Chess_cursovaya.csproj",
+              "RelativeDocumentMoniker": "Chessmate_cursovaya\\Chess_cursovaya.csproj",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\Chess_cursovaya\\Chessmate_cursovaya\\Chess_cursovaya.csproj",
+              "RelativeToolTip": "Chessmate_cursovaya\\Chess_cursovaya.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-07T11:16:23.189Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

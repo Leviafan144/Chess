@@ -1,0 +1,10 @@
+C:\Users\Пользователь\source\repos\Chessmate_cursovaya\Chessmate_cursovaya\obj\Debug\Chessmate_cursovaya.csproj.AssemblyReference.cache
+C:\Users\Пользователь\source\repos\Chessmate_cursovaya\Chessmate_cursovaya\obj\Debug\Chessmate_cursovaya.Properties.Resources.resources
+C:\Users\Пользователь\source\repos\Chessmate_cursovaya\Chessmate_cursovaya\obj\Debug\Chessmate_cursovaya.csproj.GenerateResource.cache
+C:\Users\Пользователь\source\repos\Chessmate_cursovaya\Chessmate_cursovaya\obj\Debug\Chessmate_cursovaya.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\source\repos\Chessmate_cursovaya\Chessmate_cursovaya\bin\Debug\Chessmate_cursovaya.exe.config
+C:\Users\Пользователь\source\repos\Chessmate_cursovaya\Chessmate_cursovaya\bin\Debug\Chessmate_cursovaya.exe
+C:\Users\Пользователь\source\repos\Chessmate_cursovaya\Chessmate_cursovaya\bin\Debug\Chessmate_cursovaya.pdb
+C:\Users\Пользователь\source\repos\Chessmate_cursovaya\Chessmate_cursovaya\obj\Debug\Chessmate_cursovaya.exe
+C:\Users\Пользователь\source\repos\Chessmate_cursovaya\Chessmate_cursovaya\obj\Debug\Chessmate_cursovaya.pdb
+C:\Users\Пользователь\source\repos\Chessmate_cursovaya\Chessmate_cursovaya\obj\Debug\Chessmate_cursovaya.MainForm.resources
